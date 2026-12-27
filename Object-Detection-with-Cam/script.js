@@ -161,7 +161,7 @@ function drawHandLandmarks(landmarksArray) {
         for (const mark of landmarks) {
             ctx.beginPath();
             // Need to handle mirror effect properly on canvas
-            const x = canvas.width - (mark.x * canvas.width);
+            const x = mark.x * canvas.width;
             const y = mark.y * canvas.height;
             ctx.arc(x, y, 4, 0, 2 * Math.PI);
             ctx.fill();
